@@ -7,5 +7,6 @@
     "3.11" : "https://raw.githubusercontent.com/rajveerexe/SoukPatcher/refs/heads/main/Helper/3.11.py",
     "3.12" : "https://raw.githubusercontent.com/rajveerexe/SoukPatcher/refs/heads/main/Helper/3.12.py",
     "3.13" : "https://raw.githubusercontent.com/rajveerexe/SoukPatcher/refs/heads/main/Helper/3.13.py"
-  }
+  },
+  "wheel_name" : "soukpatch-1.1.0-py3-none-any.whl"
 }
